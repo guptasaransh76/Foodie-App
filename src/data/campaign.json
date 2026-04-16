@@ -1,0 +1,96 @@
+{
+  "client": "FoodieClub",
+  "campaign": {
+    "name": "Reddit Sentiment Pilot",
+    "objective": "Improve trust and reduce skepticism for users searching FoodieClub on Reddit",
+    "platform": "Reddit",
+    "week": 1,
+    "reportingPeriod": {
+      "start": "2026-04-09",
+      "end": "2026-04-16"
+    }
+  },
+  "summary": {
+    "scheduledThreadsRemaining": 3,
+    "totalComments": 34,
+    "positiveSentimentPct": 41,
+    "negativeSentimentPct": 30,
+    "credibilitySignals": 7
+  },
+  "baseline": {
+    "positiveSentimentPct": 20,
+    "negativeSentimentPct": 55
+  },
+  "credibilitySignalBreakdown": [
+    {
+      "type": "Used it and it works",
+      "count": 3
+    },
+    {
+      "type": "Explains how discounts work",
+      "count": 2
+    },
+    {
+      "type": "Might try it",
+      "count": 2
+    }
+  ],
+  "narrativeCoverage": [
+    {
+      "narrative": "Is this legit?",
+      "status": "Covered",
+      "count": 1
+    },
+    {
+      "narrative": "What's the catch?",
+      "status": "Covered",
+      "count": 3
+    },
+    {
+      "narrative": "Real user experience",
+      "status": "Emerging",
+      "count": 3
+    },
+    {
+      "narrative": "Restaurant quality",
+      "status": "Not covered",
+      "count": 0
+    }
+  ],
+  "searchPresence": [
+    {
+      "query": "foodieclub reddit",
+      "threadsRanking": 1
+    },
+    {
+      "query": "foodieclub legit",
+      "threadsRanking": 1
+    }
+  ],
+  "weeklyTrend": [
+    { "positive": 1 },
+    { "positive": 2 },
+    { "positive": 1 },
+    { "positive": 3 },
+    { "positive": 2 },
+    { "positive": 3 },
+    { "positive": 2 }
+  ],
+  "highlightComments": [
+    {
+      "type": "positive",
+      "text": "I've used FoodieClub a few times and it's legit. The discounts are usually tied to off-hours, so it's not really a scam, just a timing thing.",
+      "upvotes": 19
+    }
+  ],
+  "takeaways": [
+    "Early traction, not resolution. The conversation has changed direction - it hasn't arrived yet.",
+    "Skepticism is still present. That is expected in this category. What matters is it is no longer the only frame.",
+    "The community is already voting up explanatory comments over skeptical ones. That is organic signal we did not manufacture."
+  ],
+  "recommendedNextSteps": [
+    "Deepen real-user proof to convert cautious interest into trust - this is the largest remaining credibility gap.",
+    "Address restaurant quality concerns to remove remaining credibility friction before it limits progress in later weeks.",
+    "Extend the off-peak framing that earned 19 upvotes into new contexts - the format is validated, now broaden its reach."
+  ]
+}
